@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webllr | Modern Design Services</title>
+  <meta
+    name="description"
+    content="Webllr is a modern design company offering social media design and brand identity services."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-blur bg-blur-1"></div>
+  <div class="bg-blur bg-blur-2"></div>
+  <div class="bg-grid"></div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <img src="images/webllr.png" alt="Webllr Logo" class="logo-img" />
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#packages" data-i18n="navPackages">Packages</a>
+        <a href="#addons" data-i18n="navAddons">Add-ons</a>
+        <a href="#portfolio" data-i18n="navPortfolio">Portfolio</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="language-switcher">
+          <button class="lang-btn active" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="ar" type="button">AR</button>
+          <button class="lang-btn" data-lang="tr" type="button">TR</button>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-content reveal">
+        <div class="hero-text">
+          <span class="badge" data-i18n="heroBadge">Creative Design Studio</span>
+
+          <h1 data-i18n="heroTitle">Modern Design Services for Your Brand</h1>
+
+          <p data-i18n="heroDesc">
+            Webllr helps businesses stand out online with clean, modern, and professional design solutions for social media and brand identity.
+          </p>
+
+          <div class="hero-actions">
+        <a
+            href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+            target="_blank"
+            class="btn btn-primary btn-glow"
+            data-i18n="heroCta"
+            >
+        Start Your Design Today
+        </a>         
+            </a>
+            <a href="#packages" class="btn btn-secondary" data-i18n="heroSecondaryCta">
+              Explore Packages
+            </a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-item">
+              <strong data-i18n="proofOneValue">Fast</strong>
+              <span data-i18n="proofOneText">Delivery</span>
+            </div>
+            <div class="proof-item">
+              <strong data-i18n="proofTwoValue">Modern</strong>
+              <span data-i18n="proofTwoText">Visual Style</span>
+            </div>
+            <div class="proof-item">
+              <strong data-i18n="proofThreeValue">Brand</strong>
+              <span data-i18n="proofThreeText">Focused Design</span>
+            </div>
+          </div>
+
+          <div class="contact-mini">
+            <span data-i18n="temporaryContact">Temporary Contact:</span>
+            <a
+                  href="https://wa.me/31684957550"
+                  target="_blank"
+                >
+                  +31684957550
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="floating-card card-1">
+            <h3 data-i18n="floating1Title">Creative</h3>
+            <p data-i18n="floating1Text">Modern social media visuals that make your brand stand out.</p>
+          </div>
+
+          <div class="floating-card card-2">
+            <h3 data-i18n="floating2Title">Minimal</h3>
+            <p data-i18n="floating2Text">Clean layouts, strong hierarchy, and attractive design systems.</p>
+          </div>
+
+          <div class="floating-card card-3">
+            <h3 data-i18n="floating3Title">Professional</h3>
+            <p data-i18n="floating3Text">Visual identity that builds trust and elevates your business.</p>
+          </div>
+
+          <div class="hero-ring"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag" data-i18n="aboutTag">About Us</span>
+          <h2 data-i18n="aboutTitle">We create visuals that elevate brands</h2>
+        </div>
+
+        <div class="about-box reveal">
+          <p data-i18n="aboutText">
+            Webllr is a modern design company specialized in social media content design and visual identity for businesses. We help brands appear more professional, attractive, and memorable across digital platforms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="packages section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag" data-i18n="packagesTag">Packages</span>
+          <h2 data-i18n="packagesTitle">Choose the package that fits your needs</h2>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card reveal">
+            <h3 data-i18n="basicTitle">Basic Package</h3>
+            <div class="package-price-block">
+              <span class="package-price-label" data-i18n="priceStartsFrom">Starts from</span>
+              <div class="package-price" data-i18n="basicPrice">$49</div>
+            </div>
+            <ul>
+              <li data-i18n="basic1">6 Social Media Post Designs</li>
+              <li data-i18n="basic2">Clean & Professional Design Style</li>
+              <li data-i18n="basic3">1 Revision per design</li>
+              <li data-i18n="basic4">Delivery in 48 Hours</li>
+            </ul>
+            <a
+                href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+                target="_blank"
+                class="btn btn-primary full-width"
+                data-i18n="getStarted"
+                >
+            Get Started
+            </a>
+          </article>
+
+          <article class="package-card featured reveal">
+            <div class="featured-badge" data-i18n="popularBadge">Best Value</div>
+            <div class="featured-glow"></div>
+            <h3 data-i18n="proTitle">Pro Package</h3>
+            <div class="package-price-block">
+              <span class="package-price-label" data-i18n="priceStartsFrom">Starts from</span>
+              <div class="package-price" data-i18n="proPrice">$89</div>
+            </div>
+            <ul>
+              <li data-i18n="pro1">12 Social Media Post Designs</li>
+              <li data-i18n="pro2">Multiple design styles</li>
+              <li data-i18n="pro3">Up to 3 revisions</li>
+              <li data-i18n="pro4">Delivery in 48 Hours</li>
+            </ul>
+            <a
+                  href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+                  target="_blank"
+                  class="btn btn-primary full-width"
+                  data-i18n="getStarted"
+                  >
+            Get Started
+            </a>
+          </article>
+
+          <article class="package-card reveal">
+            <h3 data-i18n="premiumTitle">Premium Package</h3>
+            <div class="package-price-block">
+              <span class="package-price-label" data-i18n="priceStartsFrom">Starts from</span>
+              <div class="package-price" data-i18n="premiumPrice">$139</div>
+            </div>
+            <ul>
+              <li data-i18n="premium1">20 Social Media Post Designs</li>
+              <li data-i18n="premium2">Premium & creative design concepts</li>
+              <li data-i18n="premium3">7 revisions</li>
+              <li data-i18n="premium4">Priority delivery</li>
+            </ul>
+            <a
+                  href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+                  target="_blank"
+                  class="btn btn-primary full-width"
+                  data-i18n="getStarted"
+                  >
+            Get Started
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="addons" class="addons section">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-tag" data-i18n="addonsTag">Add-ons</span>
+      <h2 data-i18n="addonsTitle">Enhance Your Package</h2>
+    </div>
+
+    <div class="addons-grid">
+
+      <article class="addon-card reveal">
+        <div class="addon-icon">✦</div>
+        <h3 data-i18n="addon1Title">Logo Design</h3>
+        <p data-i18n="addon1Text">Professional logo for your brand</p>
+        <span class="addon-price" data-i18n="addon1Price">+$49</span>
+
+        <a
+          href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20add%20Logo%20Design"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary addon-btn full-width"
+          data-i18n="addAddon"
+        >
+          Add Add-on
+        </a>
+      </article>
+
+
+      <article class="addon-card reveal">
+        <div class="addon-icon">✦</div>
+        <h3 data-i18n="addon2Title">Brand Colors + Fonts</h3>
+        <p data-i18n="addon2Text">Complete visual brand style</p>
+        <span class="addon-price" data-i18n="addon2Price">+$39</span>
+
+        <a
+          href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20add%20Brand%20Colors%20%2B%20Fonts"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary addon-btn full-width"
+          data-i18n="addAddon"
+        >
+          Add Add-on
+        </a>
+      </article>
+
+
+      <article class="addon-card reveal">
+        <div class="addon-icon">✦</div>
+        <h3 data-i18n="addon3Title">Extra 5 Posts</h3>
+        <p data-i18n="addon3Text">Add more social media content</p>
+        <span class="addon-price" data-i18n="addon3Price">+$25</span>
+
+        <a
+          href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20add%20Extra%205%20Posts"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary addon-btn full-width"
+          data-i18n="addAddon"
+        >
+          Add Add-on
+        </a>
+      </article>
+
+
+      <article class="addon-card reveal">
+        <div class="addon-icon">✦</div>
+        <h3 data-i18n="addon4Title">24H Delivery</h3>
+        <p data-i18n="addon4Text">Get your designs faster</p>
+        <span class="addon-price" data-i18n="addon4Price">+$20</span>
+
+        <a
+          href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20add%2024H%20Delivery"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary addon-btn full-width"
+          data-i18n="addAddon"
+        >
+          Add Add-on
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+    <section id="portfolio" class="portfolio section">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-tag" data-i18n="portfolioTag">Portfolio</span>
+      <h2 data-i18n="portfolioTitle">Some of our design work</h2>
+    </div>
+
+    <div class="portfolio-grid">
+      <article class="portfolio-item reveal">
+        <div class="portfolio-image-wrapper">
+        <a
+            href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+            class="portfolio-book"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="bookNow"
+        >
+        Book Now
+        </a>
+                  <img src="images/food3.png" alt="Restaurant Promotion Post" class="portfolio-image" />
+        </div>
+        <div class="portfolio-content">
+          <h3 data-i18n="portfolio1Title">Restaurant Promotion Post</h3>
+        </div>
+      </article>
+
+      <article class="portfolio-item reveal">
+        <div class="portfolio-image-wrapper">
+            <a
+                href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+                class="portfolio-book"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="bookNow"
+                >
+            Book Now
+            </a>
+          <img src="images/gym4.jpg" alt="Gym Promotion Post" class="portfolio-image" />
+        </div>
+        <div class="portfolio-content">
+          <h3 data-i18n="portfolio2Title">Gym Promotion Post</h3>
+        </div>
+      </article>
+
+      <article class="portfolio-item reveal">
+        <div class="portfolio-image-wrapper">
+        <a
+            href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+            class="portfolio-book"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="bookNow"
+            >
+              Book Now
+        </a>
+          <img src="images/coffe1.jpg" alt="Coffee Shop Promotion Post" class="portfolio-image" />
+        </div>
+        <div class="portfolio-content">
+          <h3 data-i18n="portfolio3Title">Coffee Shop Promotion Post</h3>
+        </div>
+      </article>
+
+      <article class="portfolio-item reveal">
+        <div class="portfolio-image-wrapper">
+        <a
+            href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+            class="portfolio-book"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="bookNow"
+            >
+        Book Now
+        </a>
+              <img src="images/Shoe post design _ Contact for your project.jpg" alt="Sale Discount Post" class="portfolio-image" />
+        </div>
+        <div class="portfolio-content">
+          <h3 data-i18n="portfolio7Title">Sale discount </h3>
+        </div>
+      </article>
+
+      <article class="portfolio-item reveal">
+        <div class="portfolio-image-wrapper">
+        <a
+            href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+            class="portfolio-book"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="bookNow"
+        >
+        Book Now
+        </a>
+          <img src="images/Club drive by Emaar.jpg" alt="Real Estate Post" class="portfolio-image" />
+        </div>
+        <div class="portfolio-content">
+          <h3 data-i18n="portfolio5Title">Real Estate</h3>
+        </div>
+      </article>
+
+      <article class="portfolio-item reveal">
+        <div class="portfolio-image-wrapper">
+        <a
+            href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+            class="portfolio-book"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="bookNow"
+        >
+        Book Now
+        </a>
+                  <img src="images/cloth.jpg" alt="Fashion / Clothing Post" class="portfolio-image" />
+        </div>
+        <div class="portfolio-content">
+          <h3 data-i18n="portfolio6Title">Fashion / Clothing</h3>
+        </div>
+      </article>
+
+
+    </div>
+  </div>
+</section>
+
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="contact-box reveal">
+          <span class="section-tag" data-i18n="contactTag">Contact</span>
+          <h2 data-i18n="contactTitle">Ready to start your next design project?</h2>
+          <p data-i18n="contactText">
+            Contact Webllr today and let’s build a modern visual presence for your brand.
+          </p>
+          <a
+                href="https://wa.me/31684957550?text=Hello%20Webllr%2C%20I%20want%20to%20book%20a%20design%20service"
+                target="_blank"
+                class="btn btn-primary btn-glow"
+                data-i18n="contactCta"
+              >
+                Contact Now: +31684957550
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Webllr</p>
+      <p data-i18n="footerText">Copyright 2024</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
