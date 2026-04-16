@@ -11,6 +11,10 @@ const translations = {
     navPortfolio: "Portfolio",
     navContact: "Contact",
 
+    trust1: "✔ Trusted by 100+ Businesses",
+    trust2: "✔ Unlimited Support",
+    trust3: "✔ 100% Satisfaction Guarantee",
+
     heroBadge: "Creative Design Studio",
     heroTitle: "Modern Design Services for Your Brand",
     heroDesc:
@@ -35,34 +39,42 @@ const translations = {
     floating3Text: "Visual identity that builds trust and elevates your business.",
 
     aboutTag: "About Us",
-    aboutTitle: "We create visuals that elevate brands",
+    aboutTitle: "Design that makes your brand look stronger",
+    aboutSubtitle:
+      "We create modern visual content that helps brands appear more professional, memorable, and ready to grow online.",
     aboutText:
-      "Webllr is a modern design company specialized in social media content design and visual identity for businesses. We help brands appear more professional, attractive, and memorable across digital platforms.",
+      "Webllr is a modern design studio specialized in social media content and visual identity for businesses. We help brands look more professional, attractive, and memorable across digital platforms.",
+    aboutText2:
+      "Our goal is to turn simple ideas into clean, modern visuals that help businesses build trust, improve their online presence, and stand out from competitors.",
 
     packagesTag: "Packages",
     packagesTitle: "Choose the package that fits your needs",
     priceStartsFrom: "Starts from",
-    basicPrice: "$49",
-    proPrice: "$89",
-    premiumPrice: "$139",
+    starterPrice: "$69",
+    growthPrice: "$129",
+    businessPrice: "$199",
 
-    basicTitle: "Basic Package",
+    basicTitle: "Starter Package",
     basic1: "6 Social Media Post Designs",
-    basic2: "Clean & Professional Design Style",
-    basic3: "1 Revision per design",
-    basic4: "Delivery in 48 Hours",
+    basic2: "Clean & Professional Style",
+    basic3: "2 Revisions per design",
+    basic4: "Optimized for Instagram & Facebook",
+    basic5: "Delivery in 48 Hours",
 
-    proTitle: "Pro Package",
+    proTitle: "Growth Package",
     pro1: "12 Social Media Post Designs",
-    pro2: "Multiple design styles",
-    pro3: "Up to 3 revisions",
-    pro4: "Delivery in 48 Hours",
+    pro2: "Multiple Design Styles",
+    pro3: "4 Revisions per design",
+    pro4: "Caption Suggestions",
+    pro5: "Delivery in 48 Hours",
 
-    premiumTitle: "Premium Package",
+    premiumTitle: "Business Package",
     premium1: "20 Social Media Post Designs",
-    premium2: "Premium & creative design concepts",
-    premium3: "7 revisions",
+    premium2: "Premium Creative Concepts",
+    premium3: "7 Revisions",
     premium4: "Priority delivery",
+    premium5: "Caption Suggestions",
+    premium6: "Source Files",
 
     popularBadge: "Best Value",
     getStarted: "Get Started",
@@ -71,16 +83,16 @@ const translations = {
     addonsTitle: "Enhance Your Package",
     addon1Title: "Logo Design",
     addon1Text: "Professional logo for your brand",
-    addon1Price: "+$49",
+    addon1Price: "+$70",
     addon2Title: "Brand Colors + Fonts",
     addon2Text: "Complete visual brand style",
-    addon2Price: "+$39",
+    addon2Price: "+$59",
     addon3Title: "Extra 5 Posts",
     addon3Text: "Add more social media content",
-    addon3Price: "+$25",
+    addon3Price: "+$35",
     addon4Title: "24H Delivery",
     addon4Text: "Get your designs faster",
-    addon4Price: "+$20",
+    addon4Price: "+$25",
     addAddon: "Add Add-on",
 
     portfolioTag: "Portfolio",
@@ -88,7 +100,6 @@ const translations = {
     portfolio1Title: "Restaurant Promotion Post",
     portfolio2Title: "Gym Promotion Post",
     portfolio3Title: "Coffee Shop Promotion Post",
-    portfolio4Title: "Fashion / Clothing",
     portfolio5Title: "Real Estate Promotion Post",
     portfolio6Title: "Fashion / Clothing Promotion Post",
     portfolio7Title: "Sale Discount Promotion Post",
@@ -110,6 +121,10 @@ const translations = {
     navPortfolio: "الأعمال",
     navContact: "تواصل",
 
+    trust1: "✔ موثوق من قبل أكثر من 100 شركة",
+    trust2: "✔ دعم غير محدود",
+    trust3: "✔ ضمان رضا 100٪",
+
     heroBadge: "استوديو تصميم إبداعي",
     heroTitle: "خدمات تصميم حديثة ترفع قيمة علامتك التجارية",
     heroDesc:
@@ -124,7 +139,7 @@ const translations = {
     proofThreeValue: "مبني",
     proofThreeText: "على قوة العلامة",
 
-    temporaryContact: "رقم التواصل :",
+    temporaryContact: "رقم التواصل:",
 
     floating1Title: "إبداعي",
     floating1Text: "تصاميم سوشال ميديا حديثة تساعد علامتك التجارية على التميز.",
@@ -134,60 +149,67 @@ const translations = {
     floating3Text: "هوية بصرية تبني الثقة وترفع قيمة نشاطك التجاري.",
 
     aboutTag: "من نحن",
-    aboutTitle: "نصنع تصاميم ترفع قيمة العلامات التجارية",
+    aboutTitle: "تصميم يرفع قوة علامتك التجارية",
+    aboutSubtitle:
+      "نصنع محتوى بصريًا حديثًا يساعد العلامات التجارية على الظهور بشكل أكثر احترافية، وأكثر ثباتًا في الذاكرة، وأكثر جاهزية للنمو عبر الإنترنت.",
     aboutText:
-      "Webllr هي شركة تصميم حديثة متخصصة في تصميم محتوى السوشال ميديا والهوية البصرية للشركات، حيث نساعد العلامات التجارية على الظهور بشكل احترافي وجذاب ولافت عبر المنصات الرقمية.",
+      "Webllr هو استوديو تصميم حديث متخصص في محتوى السوشال ميديا والهوية البصرية للشركات. نحن نساعد العلامات التجارية على الظهور بشكل أكثر احترافية وجاذبية وثباتًا في الذاكرة عبر المنصات الرقمية.",
+    aboutText2:
+      "هدفنا هو تحويل الأفكار البسيطة إلى تصاميم نظيفة وحديثة تساعد الشركات على بناء الثقة، وتحسين حضورها الرقمي، والتميّز عن المنافسين.",
 
     packagesTag: "الباقات",
-    packagesTitle: "اختر الباقة المناسبة لاحتياجك",
+    packagesTitle: "اختر الباقة التي تناسب احتياجاتك",
     priceStartsFrom: "تبدأ من",
-    basicPrice: "$49",
-    proPrice: "$89",
-    premiumPrice: "$139",
+    starterPrice: "$69",
+    growthPrice: "$129",
+    businessPrice: "$199",
 
-    basicTitle: "الباقة الأساسية",
-    basic1: "6 تصاميم سوشال ميديا",
-    basic2: "تصميم احترافي موحد",
-    basic3: "تعديل واحد لكل تصميم",
-    basic4: "التسليم خلال 48 ساعة",
+    basicTitle: "باقة البداية",
+    basic1: "6 تصاميم بوستات للسوشال ميديا",
+    basic2: "ستايل نظيف واحترافي",
+    basic3: "تعديلان لكل تصميم",
+    basic4: "مهيأة لإنستغرام وفيسبوك",
+    basic5: "التسليم خلال 48 ساعة",
 
-    proTitle: "باقة برو",
-    pro1: "12 تصميم سوشال ميديا",
-    pro2: "تنوع بالتصاميم",
-    pro3: "3 تعديلات",
-    pro4: "التسليم خلال 48 ساعة",
+    proTitle: "باقة النمو",
+    pro1: "12 تصميم بوستات للسوشال ميديا",
+    pro2: "أنماط تصميم متعددة",
+    pro3: "4 تعديلات لكل تصميم",
+    pro4: "اقتراحات للكابشن",
+    pro5: "التسليم خلال 48 ساعة",
 
-    premiumTitle: "الباقة المميزة",
-    premium1: "20 تصميم سوشال ميديا",
-    premium2: "تصاميم احترافية متنوعة",
+    premiumTitle: "باقة الأعمال",
+    premium1: "20 تصميم بوستات للسوشال ميديا",
+    premium2: "أفكار تصميم إبداعية احترافية",
     premium3: "7 تعديلات",
-    premium4: "تسليم سريع وأولوية بالتنفيذ",
+    premium4: "تسليم بأولوية",
+    premium5: "اقتراحات للكابشن",
+    premium6: "الملفات المصدرية",
 
-    popularBadge: "الأفضل قيمة",
+    popularBadge: "أفضل قيمة",
     getStarted: "ابدأ الآن",
 
     addonsTag: "الإضافات",
-    addonsTitle: "طوّر باقتك بإضافات قوية",
+    addonsTitle: "طوّر باقتك",
     addon1Title: "تصميم لوجو",
     addon1Text: "شعار احترافي لعلامتك التجارية",
-    addon1Price: "+$49",
-    addon2Title: "ألوان وخطوط الهوية",
-    addon2Text: "ستايل بصري متكامل للبراند",
-    addon2Price: "+$39",
-    addon3Title: "5 تصاميم إضافية",
-    addon3Text: "محتوى أكثر للسوشال ميديا",
-    addon3Price: "+$25",
+    addon1Price: "+$70",
+    addon2Title: "ألوان وخطوط العلامة التجارية",
+    addon2Text: "ستايل بصري متكامل للعلامة التجارية",
+    addon2Price: "+$59",
+    addon3Title: "5 بوستات إضافية",
+    addon3Text: "أضف المزيد من محتوى السوشال ميديا",
+    addon3Price: "+$35",
     addon4Title: "تسليم خلال 24 ساعة",
-    addon4Text: "احصل على التصاميم بشكل أسرع",
-    addon4Price: "+$20",
-    addAddon: "إضافة الخدمة",
+    addon4Text: "احصل على تصاميمك بشكل أسرع",
+    addon4Price: "+$25",
+    addAddon: "أضف إضافة",
 
     portfolioTag: "الأعمال",
     portfolioTitle: "بعض من أعمالنا التصميمية",
     portfolio1Title: "بوست ترويجي للمطاعم",
     portfolio2Title: "بوست ترويجي للجيم",
     portfolio3Title: "بوست ترويجي لكوفي شوب",
-    portfolio4Title: "الأزياء / الملابس",
     portfolio5Title: "بوست ترويجي للعقارات",
     portfolio6Title: "بوست ترويجي للأزياء / الملابس",
     portfolio7Title: "بوست ترويجي للخصومات",
@@ -208,6 +230,10 @@ const translations = {
     navAddons: "Ek Hizmetler",
     navPortfolio: "Portföy",
     navContact: "İletişim",
+
+    trust1: "✔ 100'den Fazla İşletme Tarafından Güveniliyor",
+    trust2: "✔ Sınırsız Destek",
+    trust3: "✔ %100 Memnuniyet Garantisi",
 
     heroBadge: "Yaratıcı Tasarım Stüdyosu",
     heroTitle: "Markanız İçin Modern Tasarım Hizmetleri",
@@ -233,63 +259,71 @@ const translations = {
     floating3Text: "Güven oluşturan ve işinizi yükselten görsel kimlik.",
 
     aboutTag: "Hakkımızda",
-    aboutTitle: "Markaları yükselten görseller tasarlıyoruz",
+    aboutTitle: "Markanızı daha güçlü gösteren tasarım",
+    aboutSubtitle:
+      "Markaların internette daha profesyonel, daha akılda kalıcı ve büyümeye daha hazır görünmesine yardımcı olan modern görsel içerikler üretiyoruz.",
     aboutText:
-      "Webllr, işletmeler için sosyal medya içerik tasarımı ve görsel kimlik alanında uzmanlaşmış modern bir tasarım şirketidir. Markaların dijital platformlarda daha profesyonel, çekici ve akılda kalıcı görünmesine yardımcı oluruz.",
+      "Webllr, işletmeler için sosyal medya içerikleri ve görsel kimlik alanında uzmanlaşmış modern bir tasarım stüdyosudur. Markaların dijital platformlarda daha profesyonel, dikkat çekici ve akılda kalıcı görünmesine yardımcı oluyoruz.",
+    aboutText2:
+      "Hedefimiz, basit fikirleri işletmelerin güven oluşturmasına, çevrimiçi görünürlüğünü güçlendirmesine ve rakiplerinden ayrışmasına yardımcı olan temiz ve modern görsellere dönüştürmektir.",
 
     packagesTag: "Paketler",
     packagesTitle: "İhtiyacınıza uygun paketi seçin",
     priceStartsFrom: "Başlangıç fiyatı",
-    basicPrice: "$49",
-    proPrice: "$89",
-    premiumPrice: "$139",
+    starterPrice: "$69",
+    growthPrice: "$129",
+    businessPrice: "$199",
 
-    basicTitle: "Basic Paket",
-    basic1: "6 adet Sosyal Medya Post Tasarımı",
-    basic2: "Temiz ve profesyonel tasarım stili",
-    basic3: "Her tasarım için 1 revizyon",
-    basic4: "48 saat içinde teslim",
+    basicTitle: "Başlangıç Paketi",
+    basic1: "6 Sosyal Medya Post Tasarımı",
+    basic2: "Temiz ve Profesyonel Stil",
+    basic3: "Her tasarım için 2 revizyon",
+    basic4: "Instagram ve Facebook için optimize edildi",
+    basic5: "48 Saat İçinde Teslim",
 
-    proTitle: "Pro Paket",
-    pro1: "12 adet Sosyal Medya Post Tasarımı",
-    pro2: "Farklı tasarım stilleri",
-    pro3: "3 revizyona kadar",
-    pro4: "48 saat içinde teslim",
+    proTitle: "Büyüme Paketi",
+    pro1: "12 Sosyal Medya Post Tasarımı",
+    pro2: "Birden Fazla Tasarım Stili",
+    pro3: "Her tasarım için 4 revizyon",
+    pro4: "Açıklama Önerileri",
+    pro5: "48 Saat İçinde Teslim",
 
-    premiumTitle: "Premium Paket",
-    premium1: "20 adet Sosyal Medya Post Tasarımı",
-    premium2: "Premium ve yaratıcı tasarım konseptleri",
-    premium3: "7 revizyon",
+    premiumTitle: "İşletme Paketi",
+    premium1: "20 Sosyal Medya Post Tasarımı",
+    premium2: "Premium Yaratıcı Tasarım Konseptleri",
+    premium3: "7 Revizyon",
     premium4: "Öncelikli teslimat",
+    premium5: "Açıklama Önerileri",
+    premium6: "Kaynak Dosyaları",
 
-    popularBadge: "En İyi Değer",
+    popularBadge: "En Avantajlı",
     getStarted: "Hemen Başla",
 
     addonsTag: "Ek Hizmetler",
-    addonsTitle: "Paketinizi Güçlendirin",
+    addonsTitle: "Paketinizi Geliştirin",
     addon1Title: "Logo Tasarımı",
     addon1Text: "Markanız için profesyonel logo",
-    addon1Price: "+$49",
-    addon2Title: "Marka Renkleri + Fontlar",
+    addon1Price: "+$70",
+    addon2Title: "Marka Renkleri + Yazı Tipleri",
     addon2Text: "Tam görsel marka stili",
-    addon2Price: "+$39",
+    addon2Price: "+$59",
     addon3Title: "Ekstra 5 Post",
-    addon3Text: "Daha fazla sosyal medya içeriği",
-    addon3Price: "+$25",
+    addon3Text: "Daha fazla sosyal medya içeriği ekleyin",
+    addon3Price: "+$35",
     addon4Title: "24 Saatte Teslim",
     addon4Text: "Tasarımlarınızı daha hızlı alın",
-    addon4Price: "+$20",
-    addAddon: "Ekle",
+    addon4Price: "+$25",
+    addAddon: "Ek Hizmet Ekle",
 
     portfolioTag: "Portföy",
     portfolioTitle: "Tasarım çalışmalarımızdan bazıları",
-    portfolio1Title: "Restorant Tanıtım Postu",
+    portfolio1Title: "Restoran Tanıtım Postu",
     portfolio2Title: "Spor Salonu Tanıtım Postu",
     portfolio3Title: "Kahve Dükkanı Tanıtım Postu",
     portfolio5Title: "Emlak Tanıtım Postu",
     portfolio6Title: "Moda / Giyim Tanıtım Postu",
     portfolio7Title: "İndirim / Kampanya Tanıtım Postu",
-    bookNow: "Book Now",
+    bookNow: "Şimdi Rezervasyon Yap",
 
     contactTag: "İletişim",
     contactTitle: "Bir sonraki tasarım projenize hazır mısınız?",
@@ -369,3 +403,59 @@ langButtons.forEach((button) => {
 
 const savedLanguage = localStorage.getItem("webllr-language") || "en";
 setLanguage(savedLanguage);
+
+// Lightbox
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const portfolioImages = document.querySelectorAll(".portfolio-image");
+const closeBtn = document.querySelector(".lightbox-close");
+const prevBtn = document.querySelector(".lightbox-arrow.left");
+const nextBtn = document.querySelector(".lightbox-arrow.right");
+
+let currentIndex = 0;
+
+portfolioImages.forEach((img, index) => {
+  img.addEventListener("click", () => {
+    lightbox.style.display = "flex";
+    lightboxImg.src = img.src;
+    currentIndex = index;
+  });
+});
+
+closeBtn.addEventListener("click", () => {
+  lightbox.style.display = "none";
+});
+
+lightbox.addEventListener("click", (e) => {
+  if (e.target === lightbox) {
+    lightbox.style.display = "none";
+  }
+});
+
+prevBtn.addEventListener("click", (e) => {
+  e.stopPropagation();
+  currentIndex = (currentIndex - 1 + portfolioImages.length) % portfolioImages.length;
+  lightboxImg.src = portfolioImages[currentIndex].src;
+});
+
+nextBtn.addEventListener("click", (e) => {
+  e.stopPropagation();
+  currentIndex = (currentIndex + 1) % portfolioImages.length;
+  lightboxImg.src = portfolioImages[currentIndex].src;
+});
+
+document.addEventListener("keydown", (e) => {
+  if (lightbox.style.display === "flex") {
+    if (e.key === "Escape") {
+      lightbox.style.display = "none";
+    }
+    if (e.key === "ArrowLeft") {
+      currentIndex = (currentIndex - 1 + portfolioImages.length) % portfolioImages.length;
+      lightboxImg.src = portfolioImages[currentIndex].src;
+    }
+    if (e.key === "ArrowRight") {
+      currentIndex = (currentIndex + 1) % portfolioImages.length;
+      lightboxImg.src = portfolioImages[currentIndex].src;
+    }
+  }
+});
